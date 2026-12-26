@@ -1,0 +1,19 @@
+cc_library_shared {
+    name: "libgui_shim2",
+    vendor: true,
+    srcs: [
+        "PushBlankBuffers.cpp",
+        "SurfaceShim.cpp",
+    ],
+    shared_libs: [
+        "libbinder",
+        "libgui",
+        "libui",
+        "libutils",
+        "liblog",
+    ],
+    cflags: [
+        "-Wall",
+        "-Wno-unused-parameter",
+    ],
+}
